@@ -11,6 +11,17 @@ export const ARTIST = {
 
 export const songs: Song[] = [
   {
+    id: 13,
+    albumId: 4,
+    name: ['Café y finanzas', 'Café y finanzas'],
+    image: 'assets/cafe-y-finanzas.png',
+    duration: ['2026 - today', '2026 - actualidad'],
+    description: [
+      '<p><a href="https://curso-finanzas.rodripizarro.com.ar" target="_blank" rel="noopener noreferrer"><b>Café y finanzas</b></a> is an in-person personal finance class for anyone who feels lost or anxious about managing their money.</p><p>A small group, a coffee in between, and plenty of content to learn and put into practice from the very next day.</p>',
+      '<p><a href="https://curso-finanzas.rodripizarro.com.ar" target="_blank" rel="noopener noreferrer"><b>Café y finanzas</b></a> es una clase presencial de finanzas personales orientada a cualquiera que se sienta desorientado o con ansiedad para gestionar su plata.</p><p>Un grupo chico, un café de por medio y mucho contenido para aprender y aplicarlo desde el día siguiente.</p>',
+    ],
+  },
+  {
     id: 9,
     albumId: 2,
     name: ['Siges (Pt. II)', 'Siges (Pt. II)'],
